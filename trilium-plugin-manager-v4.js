@@ -8,7 +8,7 @@
 //    4. Abra a nota de destino (ou a nota Render, se for nota separada)
 // ════════════════════════════════════════════════════════════════
 
-const $root = $container;
+const $root = api.$container;
 
 // CSS próprio do manager, injetado no <head> — imune a sanitização de render
 // notes e a temas sem regras de card (ex.: instâncias sem o tema Folio).

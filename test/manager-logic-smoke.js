@@ -45,7 +45,7 @@ const sandbox = {
   window: { location: { origin: 'http://localhost:8080' } },
   $container: jq(),
   $: () => jq(),
-  api: { runAsyncOnBackendWithManualTransactionHandling: async () => { throw new Error('stub'); } },
+  api: { $container: jq(), runAsyncOnBackendWithManualTransactionHandling: async () => { throw new Error('stub'); } },
 };
 sandbox.globalThis = sandbox;
 
