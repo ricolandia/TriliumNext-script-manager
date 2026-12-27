@@ -12,7 +12,7 @@
       "id": "weekly-planner",
       "name": "Weekly Planner",
       "description": "Simple Weekly planning board with Monday–Sunday columns.",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "minAppVersion": "0.106.0",
       "author": "ecodiv",
       "homepage": "https://github.com/ecodiv/Trilium_scripts",
@@ -22,7 +22,7 @@
         "kanban"
       ],
       "sourceUrl": "https://raw.githubusercontent.com/ecodiv/Trilium_scripts/main/weeklyplanner/planner.jsx",
-      "changelog": "Compatível com Trilium 0.109: troca o $container solto por api.$container (o 0.109 passou a executar scripts de frontend em new Function, sem o vazamento de escopo do eval antigo que expunha $container)."
+      "changelog": "Mostra (somente leitura) as tarefas das Task Lists nativas do Trilium 0.109 (#viewType=tasks) no dia do #dueDate, na Semana/Mês/Gantt: faixa violeta à esquerda + badges de prioridade, hora, lembrete e repetição; sem arrastar nem concluir, fora do backlog. Também usa api.$container (0.109)."
     },
     {
       "id": "weekly-planner-editor",
